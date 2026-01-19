@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpyScribe - Join Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai+2:wght@400..800&family=Baloo+Bhaijaan+2:wght@400..800&display=swap" rel="stylesheet">
+    <script src="./join-script.js" defer></script>
+    <style>
+    * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1E1E2F;
+            color: #f4f4f4;
+            line-height: 1.6;
+        }
+        
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #28283c;
+    padding: 1rem 0;
+    z-index: 1000;
+    font-size: medium;
+    
+}
+
+.nav-container {
+    background-color: #28283c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    /* padding: 0 1rem; */
+}
+
+.content, .links{
+    font-family: "Baloo Bhaijaan 2", system-ui;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.logo {
+    background-color: #28283c;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    padding-left: 0%;
+    margin-left: 0%;
+    color: #39FF14;
+}
+
+.nav-links {
+    background-color: #28283c;
+    
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 2rem;
+    background-color: #28283c;
+    
+}
+
+.nav-links a {
+    background-color: #28283c;
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: #39FF14;
+}
+
+.nav-links a:hover {
+    color: #ddd;
+}
+        
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    padding: 2rem;
+    margin-top: 50px;
+}
+        
+
+.content {
+    max-width: 800px;
+    margin: 11rem auto;
+    padding: 2rem;
+    background-color: #28283c;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #39FF14; /* Use the accent color */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+label {
+    font-size: 1.2rem;
+}
+
+input[type="text"] , #room{
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #444;
+    color: #fff;
+}
+
+button[type="submit"] {
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #1E1E2F;
+    color: #39FF14;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #39FF14;
+    color: #1E1E2F;
+}
+
+
+
+.footer {
+            background-color: #28283c;
+            color: #39FF14;
+            text-align: center;
+            padding: 20px 0;
+            width: 100%;
+        }
+        
+        .footer .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .footer p {
+            margin: 0;
+            font-size: 16px;
+        }
+        
+        .footer .social-media {
+            margin-top: 10px;
+        }
+        
+        .footer .social-media a {
+            color: #39FF14;
+            margin: 0 10px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        
+        .footer .social-media a:hover {
+            color: #ddd;
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">SpyScribe</a>
+            <div class="links">
+                <ul class="nav-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#roles">Roles</a></li>
+                    <li><a href="index.html#howtoplay">How To Play</a></li>
+                    <li><a href="index.html#playnow">Play Now</a></li>
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="content">
+        <h2>Join a Game</h2>
+        <p>Enter the room code provided by the host to join an existing game.</p>
+        <form id="join-game-form" action="y.html">
+            <label for="username">Player Name</label>
+            <input type="text" name="username" id="username" required>
+            <label for="room">Room:</label>
+            <select name="room" id="room" required>
+                <option value="Skeld">Skeld</option>
+                <option value="Polus">Polus</option>
+                <option value="Mira HQ">Mira HQ</option>
+                <option value="Airship">Airship</option>
+            </select>
+            <button type="submit">Join Game</button>
+        </form>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 SpyScribe. All rights reserved.</p>
+            <div class="social-media">
+                <a href="#">Meta</a>
+                <a href="#">X</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
